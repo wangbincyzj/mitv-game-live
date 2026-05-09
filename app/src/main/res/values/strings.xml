@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiTV Game Live</string>
+    <string name="default_webview_url">https://www.douyu.tv</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="webview_error">Page load failed: %1$s</string>
+</resources>

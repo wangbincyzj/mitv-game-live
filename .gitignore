@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+.idea/
+.agent_context/
+.multica/
+AGENTS.md
+local.properties
+/build/
+/.kotlin/
+app/build/
+captures/
